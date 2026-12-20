@@ -29,4 +29,6 @@ Tasks - 5P Pipeline of Prioritize - Plan - Prepare - Perform - Perfect
 - Why did the Reason 3 occur - Reason 4
 - Why did the Reason 4 occur - Reason 5 
      
-Reason 5 is the layer where you should do the required or needed changes and apply them in the system or the task process in order to subdue the error forever or like within the process itself - so it doesn't occur again on its own
+Study the Reason 5 - Prepare a plan for what needs to be done according to the reason 5 and resume the process - 
+
+Reason 5 is the real layer where you should do the required or needed changes and apply them in the system or the task process in order to subdue the error forever or like within the process itself - so it doesn't occur again on its own
