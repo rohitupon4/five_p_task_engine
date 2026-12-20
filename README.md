@@ -20,12 +20,13 @@ Tasks - 5P Pipeline of Prioritize - Plan - Prepare - Perform - Perfect
 - Plan & Schedule The task in sub-tasks and their duration or ETD
 - Prepare a check list of the resources required for the tasks - and/or the subtasks
 - Perform the tasks or subtasks according to their planned schedule 
-- Review the performed Task for their quality - Does it meet the standards needed for the job or application where it is  headed Perfect the task based on the - and give feed-back through a
-     5 Whys Pipeline 
-        - Why did the error occur - Reason 1
-        - Why did the Reason 1 occur - Reason 2
-        - Why did the Reason 2 occur - Reason 3 
-        - Why did the Reason 3 occur - Reason 4
-        - Why did the Reason 4 occur - Reason 5 
+- Review the performed Task for their quality - Does it meet the standards needed for the job or application where it is  headed Perfect the task based on the - if it meets the standards - good - if not - then put the process into the feedback loop and give feed-back through a 5 Whys Pipeline 
+
+5 Whys Pipeline - Finding the reason to subdue the error forever
+- Why did the error occur - Reason 1
+- Why did the Reason 1 occur - Reason 2
+- Why did the Reason 2 occur - Reason 3 
+- Why did the Reason 3 occur - Reason 4
+- Why did the Reason 4 occur - Reason 5 
      
-and apply the changes needed in the system or the task 
+and apply the changes needed in the system or the task according to the Reason 5  
