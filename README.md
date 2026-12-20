@@ -1,17 +1,23 @@
 # five_p_task_engine
 
-A new Flutter project.
+Notes & Tasks
 
-## Getting Started
+This app is useful for creating multi variety Notes(including text notes, paint notes, image notes and audio notes) 
+and also at the same time or simultaneously for creating tasks and tracking them using 5Ps Pipeline of Prioritize-Plan-Prepare-Perform-Perfect
 
-This project is a starting point for a Flutter application.
+Notes - 
 
-A few resources to get you started if this is your first Flutter project:
+- Audio Notes
+- Text Notes
+- Paint Notes
+- Image Notes 
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Tasks - 5P Pipeline of Prioritize - Plan - Prepare - Perform - Perfect
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Prioritize Tasks in various categories based on their 
+    - Importance Gradient &  
+    - Urgency Gradient 
+- Plan & Schedule The task in sub-tasks and their duration or ETD
+- Prepare a check list of the resources required for the tasks - and/or the subtasks
+- Perform the tasks or subtasks according to their planned schedule 
+- Review the performed Task for their quality - Does it meet the standards needed for the job or application where it is  headed Perfect the task based on the - and give feed-back through a 5 Whys Pipeline - and apply the changes needed in the system or the task 
